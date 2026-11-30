@@ -53,7 +53,7 @@ class TablePage:
         self.rows: list[Row] = []
         self.shown_rows: list[Row] = []
         self.loading = False
-        self.sort: tuple[int, bool] | None = None  # the header clicked
+        self.sort: tuple[int, bool] | None = (0, False)  # the first column
         self.error = ""
         self.info = (
             ""  # a note that is not an error, while the page waits for something
